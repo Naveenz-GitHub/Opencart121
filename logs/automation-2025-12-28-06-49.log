@@ -1,0 +1,50 @@
+20:58:44.898 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:44.908 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:44.933 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:44.933 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:44.965 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:44.996 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.038 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.041 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.070 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.070 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.095 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.095 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.115 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.115 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.143 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.143 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.166 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:58:45.168 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:58:45.215 [main] INFO  testCases.TC003_LoginDDT - ********Started TC_003_LoginDDT*********
+20:58:45.686 [main] INFO  testCases.TC003_LoginDDT - Clicked Login
+20:58:47.348 [main] INFO  testCases.TC003_LoginDDT - ********Finished TC_003_LoginDDT*********
+20:58:47.353 [main] INFO  testCases.TC003_LoginDDT - ********Started TC_003_LoginDDT*********
+20:58:57.511 [main] INFO  testCases.TC003_LoginDDT - ********Started TC_003_LoginDDT*********
+20:58:57.881 [main] INFO  testCases.TC003_LoginDDT - Clicked Login
+20:59:08.240 [main] INFO  testCases.TC003_LoginDDT - ********Finished TC_003_LoginDDT*********
+20:59:08.256 [main] INFO  testCases.TC003_LoginDDT - ********Started TC_003_LoginDDT*********
+20:59:08.624 [main] INFO  testCases.TC003_LoginDDT - Clicked Login
+20:59:18.918 [main] INFO  testCases.TC003_LoginDDT - ********Finished TC_003_LoginDDT*********
+20:59:18.939 [main] INFO  testCases.TC003_LoginDDT - ********Started TC_003_LoginDDT*********
+20:59:19.313 [main] INFO  testCases.TC003_LoginDDT - Clicked Login
+06:43:16.939 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Projects\Opencart121\grouping.xml"
+06:43:17.464 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Projects\Opencart121\grouping.xml
+
+06:43:23.680 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Starting TC001_AccountRegistrationTest***********
+06:43:23.981 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount
+06:43:24.575 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+06:43:24.585 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details..
+06:43:31.071 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+06:43:32.420 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Finished TC001_AccountRegistrationTest***********
+06:43:35.367 [main] INFO  testCases.TC002_LoginTest - *****Started TC002_LoginTest******
+06:43:36.032 [main] INFO  testCases.TC002_LoginTest - Clicked Login
+06:43:37.614 [main] INFO  testCases.TC002_LoginTest - *****Fnished TC002_LoginTest******
+06:49:54.382 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Projects\Opencart121\grouping.xml"
+06:49:54.885 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Projects\Opencart121\grouping.xml
+
+06:49:58.827 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Starting TC001_AccountRegistrationTest***********
+06:49:59.181 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount
+06:49:59.796 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link

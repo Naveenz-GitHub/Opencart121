@@ -1,0 +1,9 @@
+08:34:08.323 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+08:34:08.420 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Finished TC001_AccountRegistrationTest***********
+08:46:43.773 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Projects\Opencart121\testng.xml"
+08:46:47.652 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Starting TC001_AccountRegistrationTest***********
+08:46:48.156 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount
+08:46:48.711 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+08:46:48.712 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer details..
+08:46:55.670 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+08:46:55.776 [main] INFO  testCases.TC001_AccountRegistrationTest - ***********Finished TC001_AccountRegistrationTest***********
